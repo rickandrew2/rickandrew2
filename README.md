@@ -3,10 +3,11 @@
 ```bash
 $ whoami
 # Full-stack developer who ships end to end — APIs, databases,
-# geospatial UIs, and the AI automation that stitches business operations together
+# geospatial UIs, and the AI automation that stitches business operations together.
+# Also: AI video dramas and UGC ads, from script to final edit
 ```
 
-Aspiring Software Engineer and Automation Specialist with a Business Analytics background. I build **secure full-stack products** — role-based management systems, geospatial platforms, and modern web apps — and connect them to **AI-enabled workflows** that turn manual busywork into measurable outcomes.
+Software Engineer and AI Automation Specialist with a Business Analytics background (Cum Laude BSIT). I build **secure full-stack products** — role-based management systems, geospatial platforms, and modern web apps — and connect them to **AI-enabled workflows** that turn manual busywork into measurable outcomes. I also produce **AI video dramas and UGC video ads** end to end.
 
 I approach engineering with one goal: solve the real problem in the simplest, smartest way. AI is part of my workflow as a thinking accelerator, not a shortcut.
 
@@ -18,6 +19,8 @@ I approach engineering with one goal: solve the real problem in the simplest, sm
 
 - Built an ML-powered museum platform that reduced manual workflows by **80%**.
 - Designed and shipped three production AI automation systems: voice booking, multi-agent content, and lead operations.
+- Built FleetWise, a full-stack fleet fuel intelligence platform (Java 25, Spring Boot, React, PostgreSQL) with CI-gated tests.
+- Produced long-form AI drama ads with consistent characters across **700+ AI video generations** and **1,200+ stills**.
 - Focused on full-stack delivery that connects engineering execution to business impact.
 
 ---
@@ -26,6 +29,7 @@ I approach engineering with one goal: solve the real problem in the simplest, sm
 
 | Build | Outcome | Stack | Link |
 |---|---|---|---|
+| [FleetWise](https://github.com/rickandrew2/FleetWise) | Fleet fuel intelligence for Philippine logistics: fuel logs, driver efficiency scoring, automatic alerts and Spring Batch PDF/Excel reports. | Java 25, Spring Boot, React, PostgreSQL, Testcontainers, Playwright | [Repo](https://github.com/rickandrew2/FleetWise) |
 | Museo Sync Management System | Reduced manual museum workflows by **80%** with ML-driven and role-based operations. | React, Node.js, FastAPI, MongoDB, scikit-learn | [Live Demo](https://museo-de-malaquing-tubig.vercel.app/) |
 | GIS Cemetery Management Platform | Delivered geospatial workflows with role-based process controls and map-first operations. | TypeScript, NestJS, PostGIS, Mapbox GL | [Portfolio Case](https://rick-dev-portfolio.vercel.app) |
 | Rick Dev Portfolio | Central portfolio for projects, technical capabilities, and delivery outcomes. | Next.js, TypeScript, Tailwind CSS | [View Portfolio](https://rick-dev-portfolio.vercel.app/) |
@@ -43,6 +47,21 @@ Automation is not one dramatic AI moment — it is a sequence of small, dependab
 | A form is submitted | Agency contact system — Next.js → n8n → OpenAI → Email | Lead validated, stored, and answered as an AI-assisted draft waiting for human review |
 
 **See it scroll:** [The Living Workflow](https://rick-ai-automation-portfolio.vercel.app) — a GSAP + Lenis + three.js cinematic portfolio where you scroll through each system's execution, frame by frame. There's also [Open Mechanism](https://rick-ai-automation-portfolio.vercel.app/prototype), an interactive prototype for inspecting how voice automation handles routine work and exceptions.
+
+---
+
+## AI Video Drama Production
+
+I write, storyboard and produce **AI-generated drama and UGC-style video ads**, from script to final edit.
+
+| What | Detail |
+|---|---|
+| Long-form AI drama ads | Two ads of about 6.5 minutes each: 5 scenes, a 154-row shot map, script to final edit |
+| UGC ad variants | Three variants with A/B/C hooks for ad testing |
+| Character consistency | Same characters across **700+ AI video generations** and **1,200+ stills**, kept on model with character sheets, reference kits and a continuity ledger |
+| Repeatable pipeline | A 30-second clip production method used for every scene, packaged as two reusable Claude Code skills (storyboard pipeline and cinematography rules) |
+
+**Tools:** Seedance · GPT Image 2 · Nano Banana Pro · ElevenLabs · FFmpeg · CapCut · Claude Code
 
 ---
 
@@ -68,6 +87,8 @@ Automation is not one dramatic AI moment — it is a sequence of small, dependab
 
 ### Backend
 <p>
+	<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+	<img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
 	<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
 	<img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express" />
 	<img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" alt="NestJS" />
@@ -114,6 +135,7 @@ Automation is not one dramatic AI moment — it is a sequence of small, dependab
 - Full-stack development opportunities
 - AI integration and workflow automation roles
 - Product engineering roles where technical execution maps to business results
+- AI video production: AI drama and UGC video ads
 
 ---
 
